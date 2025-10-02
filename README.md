@@ -1,1 +1,1 @@
-# Designer-PDF-Viewer-algo
+# Designer-PDF-Viewer-algo This program calculates the area of the highlighted rectangle when selecting a word in a PDF viewer. It finds the tallest letter in the word using the given letter heights, then multiplies that height by the word’s length.
